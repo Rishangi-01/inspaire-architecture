@@ -95,21 +95,14 @@ export default function OurTeamDetails() {
 
                 <div className="pointer-events-none absolute inset-0 border border-black/[0.04] transition-all duration-500 group-hover:border-[#B69A7A]/50" />
 
-                <Link
-                  href={member.href}
-                  aria-label={`${team.profileAriaPrefix} ${member.name}${team.profileAriaSuffix}`}
-                  className="absolute right-7 top-7 z-10 flex h-[58px] w-[58px] items-center justify-center rounded-full bg-[#B69A7A] text-white shadow-lg transition-all duration-500 hover:rotate-45 hover:bg-[#d5b58d] group-hover:scale-105 sm:right-8 sm:top-8"
-                >
-                  <ArrowUpRight size={23} strokeWidth={1.6} />
-                </Link>
               </div>
 
               <div className="px-2 pt-5 text-center">
-                <Link href={member.href}>
+                <div className="cursor-pointer">
                   <h3 className="text-[18px] font-bold text-[#382C26] transition-colors duration-300 group-hover:text-[#B69A7A]">
                     {member.name}
                   </h3>
-                </Link>
+                </div>
 
                 <p className="mt-2 text-[14px] text-[#555b59]">{member.role}</p>
 

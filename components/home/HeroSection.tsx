@@ -166,7 +166,6 @@ export default function HeroSection() {
                 }}
                 className="mb-6 flex max-w-[550px] items-start gap-5 sm:gap-7"
               >
-                <span className="mt-[11px] h-[1px] w-10 shrink-0 bg-[#382C26] sm:w-12" />
 
                 <p className="max-w-[460px] text-[13px] leading-[1.9] text-white/90 sm:text-[15px] md:text-[16px]">
                   {slides[activeIndex].description}
@@ -186,7 +185,7 @@ export default function HeroSection() {
               >
                 <Link
                   href={slides[activeIndex].href}
-                  className="group inline-flex items-center gap-4 rounded-full border border-[#B69A7A] bg-[#B69A7A] px-8 py-[17px] text-[13px] font-medium text-white shadow-lg shadow-black/10 transition-all duration-500 hover:-translate-y-1 hover:bg-transparent hover:text-[#382C26] hover:shadow-xl sm:px-9 sm:py-[19px] sm:text-[14px]"
+                  className="group inline-flex items-center gap-4 rounded-full border border-[#B69A7A] bg-[#B69A7A] px-8 py-[17px] text-[13px] font-medium text-white shadow-lg shadow-black/10 transition-all duration-500 hover:-translate-y-1 hover:bg-transparent hover:text-white hover:shadow-xl sm:px-9 sm:py-[19px] sm:text-[14px]"
                 >
                   {slides[activeIndex].button}
 

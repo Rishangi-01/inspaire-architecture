@@ -145,9 +145,6 @@ export default function WhyChooseUs() {
               <div className="absolute inset-0 bg-black/0 transition-all duration-700 group-hover:bg-black/15" />
 
         
-              <div className="absolute bottom-4 right-4 flex h-10 w-10 translate-y-3 items-center justify-center rounded-full bg-white text-[#B69A7A] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                <ArrowRight size={18} />
-              </div>
             </motion.div>
           ))}
         </motion.div>

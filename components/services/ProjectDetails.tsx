@@ -299,12 +299,6 @@ export default function ProjectDetails() {
                       sizes="(max-width: 640px) 50vw, 18vw"
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                     />
-
-                    <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-500 group-hover:bg-black/30">
-                      <span className="flex h-9 w-9 translate-y-3 items-center justify-center rounded-full bg-white text-[#382C26] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                        <FiArrowUpRight size={18} />
-                      </span>
-                    </div>
                   </motion.div>
                 ))}
 

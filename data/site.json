@@ -1838,19 +1838,19 @@
             "title": "Residential Interior Design",
             "description": "We create personalized living spaces that reflect your style and functional needs.",
             "icon": "Sofa",
-            "href": "/services/residential"
+            "href": "/services/service-details"
           },
           {
             "title": "Commercial Interior Design",
             "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
             "icon": "Building2",
-            "href": "/services/commercial"
+            "href": "/services/service-details"
           },
           {
             "title": "Furniture And Decor Selection",
             "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
             "icon": "Sofa",
-            "href": "/services/furniture"
+            "href": "/services/service-details"
           },
           {
             "title": "Project Management",
@@ -3005,15 +3005,15 @@
         "informationLinks": [
           {
             "name": "About Our Company",
-            "href": "/about"
+            "href": "/about-us"
           },
           {
             "name": "View Our Service",
             "href": "/services"
           },
           {
-            "name": "Careers At Company",
-            "href": "/careers"
+            "name": "Our Team",
+            "href": "/our-team"
           },
           {
             "name": "Read Our Blog",
@@ -3024,27 +3024,27 @@
             "href": "/projects"
           }
         ],
-        "portfolioHeading": "Portfolio",
+        "portfolioHeading": "Our Projects",
         "portfolioLinks": [
           {
             "name": "Luxury Home Design",
-            "href": "/projects/luxury-home"
+            "href": "/projects"
           },
           {
             "name": "Residential Interior Design",
-            "href": "/projects/residential"
+            "href": "/projects"
           },
           {
             "name": "Commercial Space Design",
-            "href": "/projects/commercial"
+            "href": "/projects"
           },
           {
             "name": "Residential Interior Design",
-            "href": "/projects/interior"
+            "href": "/projects"
           },
           {
             "name": "Renovation And Restoration Design",
-            "href": "/projects/renovation"
+            "href": "/projects"
           }
         ],
         "contactHeading": "Contact Us",
@@ -3089,7 +3089,7 @@
             "image": "/images/hero1.webp",
             "imageAlt": "Luxury architectural design",
             "button": "Explore More",
-            "href": "/about"
+            "href": "/about-us"
           },
           {
             "eyebrow": "MODERN ARCHITECTURE",
@@ -3101,7 +3101,7 @@
             "image": "/images/hero2.webp",
             "imageAlt": "Luxury architectural design",
             "button": "Discover Projects",
-            "href": "/portfolio"
+            "href": "/projects"
           },
           {
             "eyebrow": "DESIGN YOUR DREAM",
@@ -3143,7 +3143,7 @@
           "client-centered approach"
         ],
         "button": "Read More",
-        "href": "/about"
+        "href": "/about-us"
       },
       "projects": {
         "eyebrow": "Our Projects",
@@ -3250,7 +3250,7 @@
             "description": "We create personalized living spaces that reflect your style and functional needs.",
             "image": "/images/service-1.webp",
             "alt": "Residential Interior Design",
-            "href": "/services/residential"
+            "href": "/services"
           },
           {
             "id": "02",
@@ -3258,7 +3258,7 @@
             "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
             "image": "/images/service-2.webp",
             "alt": "Commercial Interior Design",
-            "href": "/services/commercial"
+            "href": "/services"
           },
           {
             "id": "03",
@@ -3266,7 +3266,7 @@
             "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
             "image": "/images/service-3.webp",
             "alt": "Furniture And Decor Selection",
-            "href": "/services/furniture"
+            "href": "/services"
           }
         ]
       },
@@ -3288,9 +3288,9 @@
             "role": "Co-Founder & CEO",
             "image": "/images/team-1.webp",
             "alt": "Harry R. Blackston",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
             "href": "/our-team"
           },
           {
@@ -3298,9 +3298,9 @@
             "role": "Human Resources Manager",
             "image": "/images/team-2.webp",
             "alt": "Alexa Brook",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
             "href": "/our-team"
           },
           {
@@ -3308,9 +3308,9 @@
             "role": "Civil Engineering",
             "image": "/images/team-3.webp",
             "alt": "Suzen Hilly",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
             "href": "/our-team"
           }
         ]
@@ -3542,7 +3542,7 @@
           "titleHighlight": "verified suppliers",
           "description": "Gloss, matte wood texture, 200+ colors to choose from. Environmentally friendly materials, all certificates are available.",
           "button": "Discover Our Quality",
-          "href": "/about",
+          "href": "/about-us",
           "sideImage": "/images/interior-2.webp",
           "sideImageAlt": "Beautiful luxury interior with a large circular ocean-facing window",
           "backgroundTexture": "/images/architecture-pattern.webp"
@@ -3573,60 +3573,54 @@
             "role": "Co-Founder & CEO",
             "image": "/images/team-1.webp",
             "alt": "Harry R. Blackston",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/harry-blackston"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           },
           {
             "name": "Alexa Brook",
             "role": "Human Resources Manager",
             "image": "/images/team-2.webp",
             "alt": "Alexa Brook",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/alexa-brook"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           },
           {
             "name": "Suzen Hilly",
             "role": "Civil Engineering",
             "image": "/images/team-3.webp",
             "alt": "Suzen Hilly",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/suzen-hilly"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           },
           {
             "name": "Harry R. Blackston",
             "role": "Co-Founder & CEO",
             "image": "/images/team-1.webp",
             "alt": "Harry R. Blackston",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/harry-blackston"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           },
           {
             "name": "Alexa Brook",
             "role": "Human Resources Manager",
             "image": "/images/team-2.webp",
             "alt": "Alexa Brook",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/alexa-brook"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           },
           {
             "name": "Suzen Hilly",
             "role": "Civil Engineering",
             "image": "/images/team-3.webp",
             "alt": "Suzen Hilly",
-            "instagram": "#",
-            "twitter": "#",
-            "facebook": "#",
-            "href": "/team/suzen-hilly"
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
           }
         ],
         "previousLabel": "Previous page",
