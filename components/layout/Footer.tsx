@@ -70,12 +70,12 @@ export default function Footer() {
       
       <div className="pointer-events-none absolute -right-40 top-0 -z-10 h-[400px] w-[400px] rounded-full bg-[#82958b]/10 blur-[120px]" />
 
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
+      <div className="max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         
         <motion.div
           {...animation}
-          className="flex flex-col items-center justify-between gap-7 border-b border-white/10 py-9 sm:flex-row sm:py-11"
+          className="flex flex-col justify-between gap-7 border-b border-white/10 py-9 sm:flex-row sm:py-11"
         >
           
           <Link
@@ -89,12 +89,12 @@ export default function Footer() {
               width={190}
               height={65}
               priority
-              className="h-auto w-[145px] object-contain sm:w-[165px] lg:w-[190px]"
+              className="h-auto w-[200px] object-contain sm:w-[210px] lg:w-[220px]"
             />
           </Link>
 
           
-          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-7">
+          <div className="flex flex-wrap items-center gap-5 sm:gap-7">
             <span className="text-sm font-semibold tracking-wide text-white sm:text-base">
               {footer.socialsHeading}
             </span>
@@ -131,7 +131,7 @@ export default function Footer() {
         </motion.div>
 
         
-        <div className="grid grid-cols-1 gap-11 py-12 sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-[1fr_1fr_1fr_1.05fr] lg:gap-12 lg:py-12">
+        <div className="grid grid-cols-2 gap-11 py-12 sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-[1fr_1fr_1fr_1.05fr] lg:gap-12 lg:py-12">
 
           
           <motion.div {...animation} transition={{ duration: 0.7, delay: 0.1 }}>
@@ -180,7 +180,7 @@ export default function Footer() {
           </motion.div>
 
           
-          <motion.div {...animation} transition={{ duration: 0.7, delay: 0.3 }}>
+          <motion.div {...animation} transition={{ duration: 0.7, delay: 0.3 }} className="col-span-2 lg:col-span-1">
             <h3 className="mb-6 text-lg font-bold tracking-tight">
               {footer.contactHeading}
             </h3>
@@ -205,7 +205,7 @@ export default function Footer() {
           </motion.div>
 
           
-          <motion.div {...animation} transition={{ duration: 0.7, delay: 0.4 }}>
+          <motion.div {...animation} transition={{ duration: 0.7, delay: 0.4 }} className="col-span-2 lg:col-span-1">
             <h3 className="mb-6 text-lg font-bold tracking-tight">
               {footer.newsletterHeading}
             </h3>

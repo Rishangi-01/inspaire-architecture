@@ -50,7 +50,7 @@ export default function Navbar() {
               width={190}
               height={65}
               priority
-              className="h-auto w-[145px] object-contain sm:w-[165px] lg:w-[190px]"
+              className="h-auto w-[200px] object-contain sm:w-[210px] lg:w-[220px]"
             />
           </Link>
 

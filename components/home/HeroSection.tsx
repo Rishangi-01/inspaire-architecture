@@ -53,7 +53,7 @@ export default function HeroSection() {
           <SwiperSlide key={index}>
             <div className="relative h-full w-full overflow-hidden">
 
-              {/* BACKGROUND IMAGE */}
+              
               <motion.div
                 className="absolute inset-0"
                 initial={{ scale: 1.12 }}
@@ -73,7 +73,7 @@ export default function HeroSection() {
                 />
               </motion.div>
 
-              {/* DARK OVERLAY */}
+              
               <div className="absolute inset-0 bg-black/40" />
 
               <div className="absolute inset-0 bg-gradient-to-r from-[#252422]/80 via-[#252422]/45 to-black/20" />
@@ -85,7 +85,7 @@ export default function HeroSection() {
         ))}
       </Swiper>
 
-      {/* HERO CONTENT */}
+      
       <div className="pointer-events-none absolute inset-0 z-10 mx-auto flex w-full max-w-[1600px] items-center px-6 sm:px-10 lg:px-16 xl:px-20">
 
         <div className="pointer-events-auto w-full max-w-[720px]">
@@ -110,8 +110,7 @@ export default function HeroSection() {
                 },
               }}
             >
-
-              {/* EYEBROW */}
+      
               <motion.div
                 variants={{
                   hidden: { opacity: 0, y: 20 },
@@ -125,8 +124,7 @@ export default function HeroSection() {
               >
                 {slides[activeIndex].eyebrow}
               </motion.div>
-
-              {/* HEADING */}
+      
               <div className="mb-6">
                 {slides[activeIndex].title.map((line, index) => (
                   <motion.h1
@@ -153,7 +151,7 @@ export default function HeroSection() {
                   </motion.h1>
                 ))}
               </div>
-
+              
               
               <motion.div
                 variants={{
@@ -172,7 +170,7 @@ export default function HeroSection() {
                 </p>
               </motion.div>
 
-              {/* EXPLORE BUTTON */}
+      
               <motion.div
                 variants={{
                   hidden: { opacity: 0, y: 25 },
@@ -203,10 +201,10 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* SLIDER PAGINATION */}
+      
       <div className="hero-pagination absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 items-center justify-center gap-[7px] sm:bottom-10" />
 
-      {/* DECORATIVE BOTTOM LINE */}
+      
       <div className="absolute bottom-0 left-0 z-10 h-[2px] w-full bg-white/10">
         <motion.div
           key={activeIndex}
