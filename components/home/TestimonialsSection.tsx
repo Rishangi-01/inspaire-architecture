@@ -46,9 +46,6 @@ export default function TestimonialsSection() {
     >
       <div className="grid min-h-[600px] grid-cols-1 lg:grid-cols-2 max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* ================================= */}
-        {/* LEFT IMAGE SLIDER */}
-        {/* ================================= */}
 
         <motion.div
           initial={{ opacity: 0, x: -45 }}
@@ -86,24 +83,22 @@ export default function TestimonialsSection() {
                     className="object-cover transition-transform duration-[6000ms] ease-out hover:scale-105"
                   />
 
-                  {/* IMAGE OVERLAY */}
+
                   <div className="absolute inset-0 bg-black/[0.08]" />
                 </div>
               </SwiperSlide>
             ))}
           </Swiper>
 
-          {/* IMAGE BOTTOM DECORATION */}
+
           <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-24 bg-gradient-to-t from-black/15 to-transparent" />
         </motion.div>
 
-        {/* ================================= */}
-        {/* RIGHT TESTIMONIAL CONTENT */}
-        {/* ================================= */}
+
 
         <div className="relative flex min-w-0 flex-col justify-center overflow-hidden px-6 py-14 sm:px-10 sm:py-16 lg:px-10 lg:py-12 xl:px-[50px]">
 
-          {/* BACKGROUND QUOTE */}
+
           <Quote
             size={145}
             strokeWidth={0}
@@ -111,7 +106,7 @@ export default function TestimonialsSection() {
             className="pointer-events-none absolute right-8 top-7 rotate-180 text-[#B69A7A]/[0.07] sm:right-10 sm:top-9"
           />
 
-          {/* SECTION LABEL */}
+
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -131,7 +126,7 @@ export default function TestimonialsSection() {
             </span>
           </motion.div>
 
-          {/* HEADING */}
+
           <motion.h2
             variants={fadeUp}
             initial="hidden"
@@ -144,10 +139,6 @@ export default function TestimonialsSection() {
               {testimonialContent.titleHighlight}
             </span>
           </motion.h2>
-
-          {/* ================================= */}
-          {/* TESTIMONIAL SLIDER */}
-          {/* ================================= */}
 
           <Swiper
             modules={[Autoplay, EffectFade, Pagination]}
@@ -175,7 +166,7 @@ export default function TestimonialsSection() {
               <SwiperSlide key={index}>
                 <div className="flex flex-col">
 
-                  {/* STAR RATING */}
+
                   <div className="mb-6 flex items-center gap-[5px]">
                     {Array.from({
                       length: item.rating,
@@ -190,12 +181,12 @@ export default function TestimonialsSection() {
                     ))}
                   </div>
 
-                  {/* REVIEW */}
+
                   <p className="mb-10 max-w-[590px] text-[15px] leading-[2.1] text-[#343a38] sm:text-[16px] lg:text-[16px]">
                     {item.review}
                   </p>
 
-                  {/* CLIENT PROFILE */}
+
                   <div className="flex items-center gap-4">
 
                     <div className="relative h-[62px] w-[62px] shrink-0 overflow-hidden rounded-full border-2 border-white shadow-sm">
@@ -225,7 +216,7 @@ export default function TestimonialsSection() {
             ))}
           </Swiper>
 
-          {/* SLIDER PAGINATION */}
+
           <div className="testimonial-pagination relative z-10 mt-6 flex items-center gap-2" />
 
         </div>

@@ -40,7 +40,7 @@ export default function ProjectsSection() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            {/* EYEBROW */}
+           
             <div className="mb-5 flex items-center gap-3">
               <span className="h-[1px] w-6 bg-[#B69A7A]" />
 
@@ -54,7 +54,7 @@ export default function ProjectsSection() {
               </span>
             </div>
 
-            {/* HEADING */}
+           
             <h2 className="max-w-[600px] text-[34px] font-bold leading-[1.2] tracking-[-1px] text-white sm:text-[42px] lg:text-[46px]">
               {siteContent.home.projects.titleFirst}{" "}
               <span className="text-[#B69A7A]">

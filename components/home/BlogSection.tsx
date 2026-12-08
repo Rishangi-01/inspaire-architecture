@@ -40,9 +40,7 @@ export default function BlogSection() {
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* ================================= */}
-        {/* SECTION HEADER */}
-        {/* ================================= */}
+       
 
         <motion.div
           initial={{ opacity: 0, y: 25 }}
@@ -53,7 +51,7 @@ export default function BlogSection() {
         >
           <div>
 
-            {/* SECTION LABEL */}
+           
             <div className="mb-5 flex items-center gap-3">
               <span className="h-[1px] w-6 bg-[#B69A7A]" />
 
@@ -67,7 +65,7 @@ export default function BlogSection() {
               </span>
             </div>
 
-            {/* HEADING */}
+           
             <h2 className="max-w-[650px] text-[34px] font-bold leading-[1.2] tracking-[-1px] text-[#382C26] sm:text-[42px] lg:text-[46px]">
               {blogContent.titleFirst}{" "}
               <span className="text-[#B69A7A]">
@@ -77,7 +75,7 @@ export default function BlogSection() {
 
           </div>
 
-          {/* VIEW ALL BLOG BUTTON */}
+         
           <Link
             href={blogContent.href}
             className="group inline-flex h-[50px] w-fit shrink-0 items-center justify-center gap-4 bg-[#B69A7A] px-6 text-[14px] font-semibold text-white transition-all duration-500 hover:-translate-y-1 hover:bg-[#382C26] hover:shadow-xl"
@@ -93,9 +91,7 @@ export default function BlogSection() {
 
         </motion.div>
 
-        {/* ================================= */}
-        {/* BLOG CARDS */}
-        {/* ================================= */}
+        
 
         <motion.div
           variants={containerVariants}
@@ -116,9 +112,7 @@ export default function BlogSection() {
               className="group min-w-0"
             >
 
-              {/* ================================= */}
-              {/* BLOG IMAGE */}
-              {/* ================================= */}
+              
 
               <Link
                 href={blog.href}
@@ -134,10 +128,10 @@ export default function BlogSection() {
                   className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110"
                 />
 
-                {/* IMAGE OVERLAY */}
+               
                 <div className="absolute inset-0 bg-black/0 transition-all duration-700 group-hover:bg-black/15" />
 
-                {/* HOVER ARROW */}
+               
                 <span className="absolute right-6 top-6 flex h-[48px] w-[48px] items-center justify-center rounded-full bg-[#B69A7A] text-white shadow-md transition-all duration-500 group-hover:rotate-45 group-hover:bg-[#d5b58d] group-hover:shadow-xl sm:right-7 sm:top-7 sm:h-[54px] sm:w-[54px]">
                   <ArrowUpRight
                     size={22}
@@ -147,20 +141,18 @@ export default function BlogSection() {
 
               </Link>
 
-              {/* ================================= */}
-              {/* BLOG CONTENT */}
-              {/* ================================= */}
+            
 
               <div className="pt-5">
 
-                {/* BLOG TITLE */}
+               
                 <Link href={blog.href}>
                   <h3 className="max-w-[420px] text-[17px] font-bold leading-[1.55] text-[#382C26] transition-colors duration-300 group-hover:text-[#B69A7A] sm:text-[18px]">
                     {blog.title}
                   </h3>
                 </Link>
 
-                {/* READ MORE */}
+               
                 <Link
                   href={blog.href}
                   className="group/read mt-4 inline-flex items-center gap-2 text-[14px] font-medium text-[#382C26] transition-colors duration-300 hover:text-[#B69A7A]"

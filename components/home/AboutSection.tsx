@@ -184,7 +184,7 @@ export default function AboutSection() {
             {about.description}
           </motion.p>
 
-          {/* FEATURES + CONTACT */}
+     
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -193,7 +193,7 @@ export default function AboutSection() {
             className="mb-10 grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-5"
           >
 
-            {/* LEFT FEATURES */}
+           
             <div className="space-y-5">
               {about.features.map((feature, index) => (
               <div key={index} className="flex items-center gap-3">
@@ -208,7 +208,7 @@ export default function AboutSection() {
             </div>
           </motion.div>
 
-          {/* BOTTOM CTA + FOUNDER */}
+          
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -217,7 +217,7 @@ export default function AboutSection() {
             className="flex flex-col items-start gap-8 border-t border-[#e5e7e6] pt-8 sm:flex-row sm:items-center sm:justify-between sm:gap-5"
           >
 
-            {/* READ MORE BUTTON */}
+           
             <Link
               href={about.href}
               className="group inline-flex items-center gap-4 bg-[#B69A7A] px-6 py-[15px] text-[14px] font-semibold text-white transition-all duration-500 hover:-translate-y-1 hover:bg-[#382C26] hover:shadow-xl"

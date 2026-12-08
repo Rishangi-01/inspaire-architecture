@@ -23,13 +23,11 @@ export default function FAQSection() {
     >
       <div className="grid grid-cols-1 lg:grid-cols-[59%_41%] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* ================================= */}
-        {/* LEFT CONTENT */}
-        {/* ================================= */}
+       
 
         <div className="flex flex-col justify-center lg:pr-[7.5%] xl:pr-[7.5%]">
 
-          {/* SECTION LABEL */}
+      
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -49,7 +47,7 @@ export default function FAQSection() {
             </span>
           </motion.div>
 
-          {/* HEADING */}
+         
           <motion.h2
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -63,7 +61,7 @@ export default function FAQSection() {
             </span>
           </motion.h2>
 
-          {/* DESCRIPTION */}
+       
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -74,9 +72,7 @@ export default function FAQSection() {
             {faqContent.description}
           </motion.p>
 
-          {/* ================================= */}
-          {/* FAQ ACCORDION */}
-          {/* ================================= */}
+       
 
           <div className="w-full">
 
@@ -96,7 +92,7 @@ export default function FAQSection() {
                   className="border-b border-[#e9e9e9]"
                 >
 
-                  {/* QUESTION */}
+             
                   <button
                     type="button"
                     onClick={() => toggleFAQ(index)}
@@ -111,7 +107,7 @@ export default function FAQSection() {
                       {faq.question}
                     </span>
 
-                    {/* PLUS / MINUS ICON */}
+                 
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center text-[#382C26] transition-all duration-300 group-hover:text-[#B69A7A]">
                       <AnimatePresence mode="wait" initial={false}>
                         {isOpen ? (
@@ -140,7 +136,7 @@ export default function FAQSection() {
 
                   </button>
 
-                  {/* ANSWER */}
+
                   <AnimatePresence initial={false}>
                     {isOpen && (
                       <motion.div
@@ -177,9 +173,7 @@ export default function FAQSection() {
           </div>
         </div>
 
-        {/* ================================= */}
-        {/* RIGHT IMAGE */}
-        {/* ================================= */}
+    
 
         <motion.div
           initial={{ opacity: 0, x: 40 }}
@@ -201,7 +195,7 @@ export default function FAQSection() {
             className="object-cover object-center transition-transform duration-[1500ms] ease-out group-hover:scale-105"
           />
 
-          {/* IMAGE OVERLAY */}
+         
           <div className="absolute inset-0 bg-black/[0.03] transition-colors duration-700 group-hover:bg-black/[0.10]" />
 
         </motion.div>

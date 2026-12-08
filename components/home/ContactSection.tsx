@@ -38,9 +38,7 @@ export default function ContactSection() {
     >
       <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-[60px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* ================================= */}
-        {/* LEFT IMAGE */}
-        {/* ================================= */}
+      
 
         <motion.div
           initial={{ opacity: 0, x: -45 }}
@@ -61,20 +59,18 @@ export default function ContactSection() {
             className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
           />
 
-          {/* Image hover overlay */}
+       
           <div className="absolute inset-0 bg-black/0 transition-colors duration-700 group-hover:bg-black/10" />
 
-          {/* Decorative border */}
+    
           <div className="pointer-events-none absolute inset-0 border border-black/[0.03]" />
         </motion.div>
 
-        {/* ================================= */}
-        {/* RIGHT CONTACT CONTENT */}
-        {/* ================================= */}
+    
 
         <div className="w-full">
 
-          {/* SECTION LABEL */}
+        
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -94,7 +90,7 @@ export default function ContactSection() {
             </span>
           </motion.div>
 
-          {/* HEADING */}
+       
           <motion.h2
             variants={fadeUp}
             initial="hidden"
@@ -108,7 +104,7 @@ export default function ContactSection() {
             </span>
           </motion.h2>
 
-          {/* DESCRIPTION */}
+         
           <motion.p
             variants={fadeUp}
             initial="hidden"
@@ -119,7 +115,7 @@ export default function ContactSection() {
             {contact.description} <span className="font-semibold">{contact.requiredMarker}</span>.
           </motion.p>
 
-          {/* CONTACT FORM */}
+        
           <motion.form
             variants={fadeUp}
             initial="hidden"
@@ -129,7 +125,7 @@ export default function ContactSection() {
             className="w-full"
           >
 
-            {/* NAME + EMAIL */}
+           
             <div className="mb-6 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-[30px]">
 
               <input
@@ -152,7 +148,7 @@ export default function ContactSection() {
 
             </div>
 
-            {/* PHONE */}
+            
             <div className="mb-6">
               <input
                 type={phoneField.type}
@@ -163,7 +159,7 @@ export default function ContactSection() {
               />
             </div>
 
-            {/* MESSAGE */}
+           
             <div className="mb-10">
               <textarea
                 name={messageField.name}
@@ -174,7 +170,7 @@ export default function ContactSection() {
               />
             </div>
 
-            {/* SUBMIT BUTTON */}
+          
             <div className="flex flex-wrap items-center gap-5">
 
               <button
@@ -206,9 +202,7 @@ export default function ContactSection() {
 
       </div>
 
-      {/* ================================= */}
-      {/* INPUT FIELD GLOBAL STYLES */}
-      {/* ================================= */}
+    
 
       <style jsx global>{`
         .contact-input {

@@ -17,7 +17,7 @@ export default function MaterialsSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-16">
+    <section className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-16 w-full">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         <div className="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-2 lg:gap-[30px]">

@@ -43,17 +43,17 @@ export default function ServicesSection() {
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* SECTION HEADER */}
+       
         <div className="mb-12 grid grid-cols-1 items-start gap-6 md:mb-14 md:grid-cols-[1.2fr_0.8fr] md:items-center">
 
-          {/* LEFT HEADING */}
+         
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            {/* EYEBROW */}
+          
             <div className="mb-5 flex items-center gap-3">
               <span className="h-[1px] w-6 bg-[#B69A7A]" />
 
@@ -67,7 +67,7 @@ export default function ServicesSection() {
               </span>
             </div>
 
-            {/* TITLE */}
+         
             <h2 className="max-w-[570px] text-[34px] font-bold leading-[1.2] tracking-[-1px] text-[#382C26] sm:text-[40px] lg:text-[43px]">
               {services.titleFirst}{" "}
               <span className="text-[#B69A7A]">
@@ -76,7 +76,7 @@ export default function ServicesSection() {
             </h2>
           </motion.div>
 
-          {/* RIGHT DESCRIPTION */}
+         
           <motion.p
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -88,7 +88,7 @@ export default function ServicesSection() {
           </motion.p>
         </div>
 
-        {/* SERVICE CARDS */}
+      
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -109,7 +109,7 @@ export default function ServicesSection() {
                 className="absolute inset-0 z-20"
               />
 
-              {/* BACKGROUND IMAGE */}
+            
               <Image
                 src={service.image}
                 alt={service.alt}
@@ -118,13 +118,13 @@ export default function ServicesSection() {
                 className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110"
               />
 
-              {/* DARK OVERLAY */}
+         
               <div className="absolute inset-0 bg-black/15 transition-all duration-700 group-hover:bg-black/25" />
 
-              {/* BOTTOM GRADIENT */}
+            
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/5 transition-opacity duration-700 group-hover:from-black/90" />
 
-              {/* TOP ARROW BUTTON */}
+            
               <div className="absolute right-7 top-7 z-10 flex h-[46px] w-[46px] items-center justify-center rounded-full bg-[#B69A7A]/90 text-white shadow-lg backdrop-blur-sm transition-all duration-500 group-hover:rotate-45 group-hover:bg-[#B69A7A] group-hover:scale-110 sm:right-8 sm:top-8">
                 <ArrowUpRight
                   size={21}
@@ -132,37 +132,37 @@ export default function ServicesSection() {
                 />
               </div>
 
-              {/* CARD CONTENT */}
+          
               <div className="absolute bottom-0 left-0 z-10 w-full p-6 sm:p-7">
 
-                {/* SMALL LINE */}
+             
                 <div className="mb-4 h-[2px] w-8 origin-left bg-[#B69A7A] transition-all duration-500 group-hover:w-16" />
 
-                {/* TITLE */}
+               
                 <h3 className="mb-2 text-[16px] font-bold leading-snug text-white transition-transform duration-500 group-hover:-translate-y-1 sm:text-[16px]">
                   {service.title}
                 </h3>
 
-                {/* DESCRIPTION */}
+              
                 <p className="max-w-[330px] text-[12px] leading-[1.8] text-white/90 sm:text-[13px]">
                   {service.description}
                 </p>
 
-                {/* EXPLORE LABEL */}
+              
                 <div className="mt-4 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[1.5px] text-[#382C26] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 -translate-y-2">
                   {services.exploreLabel}
                   <ArrowRight size={14} />
                 </div>
               </div>
 
-              {/* BORDER HOVER */}
+         
               <div className="pointer-events-none absolute inset-0 z-10 border border-white/0 transition-all duration-500 group-hover:border-white/40" />
 
             </motion.div>
           ))}
         </motion.div>
 
-        {/* SEE ALL SERVICES BUTTON */}
+       
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}

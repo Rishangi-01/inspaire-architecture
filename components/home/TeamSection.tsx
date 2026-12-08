@@ -46,9 +46,7 @@ export default function TeamSection() {
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* ================================= */}
-        {/* SECTION HEADING */}
-        {/* ================================= */}
+       
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -57,7 +55,7 @@ export default function TeamSection() {
           transition={{ duration: 0.8 }}
           className="mb-12 text-center sm:mb-14"
         >
-          {/* EYEBROW */}
+        
           <div className="mb-5 flex items-center justify-center gap-3">
             <span className="h-[1px] w-6 bg-[#B69A7A]" />
 
@@ -73,7 +71,7 @@ export default function TeamSection() {
             <span className="h-[1px] w-6 bg-[#B69A7A]" />
           </div>
 
-          {/* TITLE */}
+        
           <h2 className="text-[34px] font-bold leading-tight tracking-[-1px] text-[#382C26] sm:text-[42px] lg:text-[46px]">
             {team.titleFirst}{" "}
             <span className="text-[#B69A7A]">
@@ -86,9 +84,7 @@ export default function TeamSection() {
           </p>
         </motion.div>
 
-        {/* ================================= */}
-        {/* TEAM CARDS */}
-        {/* ================================= */}
+        
 
         <motion.div
           variants={containerVariants}
@@ -108,9 +104,7 @@ export default function TeamSection() {
               className="group relative w-full"
             >
 
-              {/* ================================= */}
-              {/* TEAM IMAGE */}
-              {/* ================================= */}
+        
 
               <div className="relative aspect-[1.05/1] w-full overflow-hidden bg-[#eef0ed]">
 
@@ -122,13 +116,13 @@ export default function TeamSection() {
                   className="object-cover object-center transition-transform duration-[1200ms] ease-out group-hover:scale-110"
                 />
 
-                {/* IMAGE OVERLAY */}
+        
                 <div className="absolute inset-0 bg-black/0 transition-colors duration-700 group-hover:bg-black/10" />
 
-                {/* IMAGE BORDER */}
+        
                 <div className="pointer-events-none absolute inset-0 border border-black/[0.04] transition-all duration-500 group-hover:border-[#B69A7A]/50" />
 
-                {/* ARROW BUTTON */}
+        
                 <Link
                   href={member.href}
                   aria-label={`${team.profileAriaPrefix} ${member.name}${team.profileAriaSuffix}`}
@@ -142,64 +136,21 @@ export default function TeamSection() {
 
               </div>
 
-              {/* ================================= */}
-              {/* TEAM INFORMATION */}
-              {/* ================================= */}
+        
 
               <div className="px-2 pt-5 text-center">
 
-                {/* NAME */}
+        
                 <Link href={member.href}>
                   <h3 className="text-[18px] font-bold text-[#382C26] transition-colors duration-300 group-hover:text-[#B69A7A]">
                     {member.name}
                   </h3>
                 </Link>
 
-                {/* DESIGNATION */}
+        
                 <p className="mt-2 text-[14px] text-[#555b59]">
                   {member.role}
                 </p>
-
-                {/* ================================= */}
-                {/* SOCIAL MEDIA */}
-                {/* ================================= */}
-
-                <div className="mt-6 flex items-center justify-center gap-3">
-
-                  {/* INSTAGRAM */}
-                  <a
-                    href={member.instagram}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.instagram}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaInstagram size={17} />
-                  </a>
-
-                  {/* X / TWITTER */}
-                  <a
-                    href={member.twitter}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.twitter}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaXTwitter size={16} />
-                  </a>
-
-                  {/* FACEBOOK */}
-                  <a
-                    href={member.facebook}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.facebook}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaFacebookF size={16} />
-                  </a>
-
-                </div>
               </div>
 
             </motion.div>

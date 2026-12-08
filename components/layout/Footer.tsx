@@ -48,7 +48,7 @@ export default function Footer() {
 
     if (!email.trim()) return;
 
-    // Connect your newsletter API here.
+   
     setSubscribed(true);
     setEmail("");
   };

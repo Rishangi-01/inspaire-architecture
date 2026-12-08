@@ -31,14 +31,14 @@ export default function Navbar() {
       className="fixed top-0 left-0 z-50 w-full"
     >
       <nav className="relative border-b border-white/10 bg-[#382C26] backdrop-blur-md">
-        {/* Background image and overlay */}
+       
         <div
           className="absolute inset-0 -z-10 bg-cover bg-center"
         />
 
         <div className="mx-auto flex h-[86px] max-w-[1600px] items-center justify-between lg:h-[94px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
-          {/* LOGO */}
+       
           <Link
             href={logo.homeHref}
             className="relative z-10 flex shrink-0 items-center"
@@ -54,7 +54,7 @@ export default function Navbar() {
             />
           </Link>
 
-          {/* DESKTOP NAVIGATION */}
+       
           <div className="hidden items-center gap-6 lg:flex xl:gap-8">
             {navItems.map((item, index) => (
               <motion.div
@@ -81,11 +81,11 @@ export default function Navbar() {
                     />
                   )}
 
-                  {/* Hover underline */}
+       
                   <span className="absolute bottom-0 left-0 h-[1px] w-0 bg-[#c6a47d] transition-all duration-300 group-hover:w-full" />
                 </Link>
 
-                {/* DESKTOP DROPDOWN */}
+       
                 {item.dropdown.length > 0 && (
                   <div className="invisible absolute left-0 top-[78px] w-[230px] translate-y-3 border-t-2 border-[#c6a47d] bg-[#292827] py-3 opacity-0 shadow-2xl transition-all duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
                     {item.dropdown.map((subItem, index) => (
@@ -102,7 +102,7 @@ export default function Navbar() {
               </motion.div>
             ))}
 
-            {/* CONTACT BUTTON */}
+            
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
@@ -118,7 +118,7 @@ export default function Navbar() {
             </motion.div>
           </div>
 
-          {/* MOBILE MENU BUTTON */}
+          
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? navigation.menuCloseLabel : navigation.menuOpenLabel}
@@ -139,7 +139,7 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* MOBILE NAVIGATION */}
+        
         <AnimatePresence>
           {mobileOpen && (
             <motion.div
@@ -220,7 +220,7 @@ export default function Navbar() {
                   </motion.div>
                 ))}
 
-                {/* MOBILE CONTACT BUTTON */}
+        
                 <Link
                   href={navigation.mobileContactHref}
                   onClick={() => setMobileOpen(false)}
